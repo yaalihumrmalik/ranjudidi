@@ -1,0 +1,449 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 50% 35%, #102b50 0%, transparent 55%),
+        #050d1b;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+}
+
+.page-wrapper {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 10px 35px;
+}
+
+/* MAIN CARD */
+
+.main-card {
+    width: 100%;
+    padding: 38px 28px 27px;
+    text-align: center;
+    background: linear-gradient(145deg, #101c2e, #0d1727);
+    border: 1px solid rgba(105, 137, 178, .25);
+    border-radius: 40px;
+    box-shadow:
+        0 15px 45px rgba(0,0,0,.35),
+        inset 0 1px 15px rgba(255,255,255,.025);
+}
+
+/* OFFICIAL BADGE */
+
+.official-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 8px 17px;
+    border-radius: 30px;
+    background: linear-gradient(145deg, #1d2b40, #172338);
+    color: #c9d3e3;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.online-dot {
+    width: 11px;
+    height: 11px;
+    background: #00ff78;
+    border-radius: 50%;
+    box-shadow:
+        0 0 8px #00ff78,
+        0 0 16px rgba(0,255,120,.8);
+}
+
+/* LOGO */
+
+.logo-wrapper {
+    width: 180px;
+    height: 180px;
+    position: relative;
+    margin: 0 auto 22px;
+}
+
+.logo-ring {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    padding: 7px;
+    border: 5px solid #087dff;
+    background: #020b15;
+    box-shadow:
+        0 0 12px #087dff,
+        0 0 25px rgba(0,100,255,.4);
+}
+
+.channel-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #00e64d;
+    display: block;
+}
+
+.telegram-mini {
+    position: absolute;
+    bottom: 7px;
+    right: 0;
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(145deg, #25c9ff, #0088cc);
+    border: 3px solid #102035;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,.4);
+}
+
+.telegram-mini svg {
+    width: 23px;
+    height: 23px;
+}
+
+/* CHANNEL TITLE */
+
+.channel-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: nowrap;
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 5.5vw, 39px);
+    font-weight: 900;
+    white-space: nowrap;
+    color: #fff;
+    text-shadow: 0 2px 3px rgba(0,0,0,.6);
+    margin-bottom: 14px;
+}
+
+.recycle,
+.explosion {
+    font-family: Arial, sans-serif;
+    font-size: .9em;
+}
+
+/* DESCRIPTION */
+
+.description {
+    color: #bdcbe0;
+    font-size: 21px;
+    line-height: 1.5;
+    margin: 0 auto 22px;
+    max-width: 460px;
+}
+
+/* FEATURES */
+
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 27px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 13px;
+    background: linear-gradient(145deg, #1d2b40, #172338);
+    border: 1px solid rgba(255,255,255,.04);
+    border-radius: 30px;
+    color: #edf3ff;
+    font-size: 16px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.free-icon {
+    color: #18dc91;
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.instant-icon {
+    color: #ffae20;
+    font-size: 19px;
+}
+
+.shield-icon {
+    color: #48a7ff;
+    font-size: 21px;
+}
+
+/* JOIN BUTTON */
+
+.join-button {
+    width: 100%;
+    min-height: 102px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    text-decoration: none;
+    color: white;
+    text-align: left;
+    border: 2px solid #1599ff;
+    border-radius: 34px;
+    background: linear-gradient(
+        110deg,
+        #168cff,
+        #0875f3 55%,
+        #0066e9
+    );
+    box-shadow:
+        0 7px 20px rgba(0,112,255,.4),
+        inset 0 2px 9px rgba(255,255,255,.25);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.join-button:active {
+    transform: scale(.98);
+}
+
+.telegram-icon {
+    width: 68px;
+    height: 68px;
+    flex-shrink: 0;
+    border-radius: 20px;
+    background: rgba(100,190,255,.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.telegram-icon svg {
+    width: 38px;
+    height: 38px;
+}
+
+.join-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.join-text strong {
+    font-size: 26px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.join-text small {
+    font-size: 16px;
+    color: #e3f2ff;
+    white-space: nowrap;
+}
+
+.arrow-circle {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: white;
+    color: #0875eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+/* JOIN STEPS */
+
+.join-steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0 12px;
+    color: #cbd8ed;
+    font-size: 17px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #26b2ff, #0867e8);
+    color: white;
+    font-weight: 800;
+    box-shadow: 0 0 10px rgba(0,130,255,.3);
+}
+
+.step strong {
+    color: #fff;
+}
+
+.step-arrow {
+    color: #54708f;
+    font-size: 20px;
+}
+
+/* STATUS */
+
+.status {
+    color: #9fb2ce;
+    font-size: 17px;
+}
+
+.status strong {
+    color: #12a66c;
+}
+
+/* DISCLAIMER */
+
+.disclaimer {
+    padding: 19px 8px 0;
+    text-align: center;
+    color: #8795aa;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .page-wrapper {
+        padding: 0 8px 25px;
+    }
+
+    .main-card {
+        padding: 28px 15px 23px;
+        border-radius: 30px;
+    }
+
+    .logo-wrapper {
+        width: 155px;
+        height: 155px;
+        margin-bottom: 20px;
+    }
+
+    .official-badge {
+        font-size: 15px;
+        padding: 7px 15px;
+    }
+
+    .channel-title {
+        font-size: clamp(22px, 6vw, 29px);
+        gap: 4px;
+    }
+
+    .description {
+        font-size: 17px;
+    }
+
+    .features {
+        gap: 6px;
+    }
+
+    .feature {
+        font-size: 13px;
+        padding: 8px 10px;
+        gap: 5px;
+    }
+
+    .join-button {
+        min-height: 82px;
+        padding: 9px;
+        gap: 10px;
+        border-radius: 27px;
+    }
+
+    .telegram-icon {
+        width: 53px;
+        height: 53px;
+        border-radius: 15px;
+    }
+
+    .telegram-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .join-text strong {
+        font-size: clamp(17px, 4.5vw, 23px);
+    }
+
+    .join-text small {
+        font-size: 12px;
+    }
+
+    .arrow-circle {
+        width: 37px;
+        height: 37px;
+        font-size: 22px;
+    }
+
+    .join-steps {
+        font-size: 14px;
+        gap: 7px;
+    }
+
+    .step-number {
+        width: 27px;
+        height: 27px;
+    }
+
+    .disclaimer {
+        font-size: 13px;
+        padding-top: 17px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .channel-title {
+        font-size: 21px;
+    }
+
+    .join-button {
+        gap: 7px;
+    }
+
+    .join-text strong {
+        font-size: 17px;
+    }
+
+    .join-text small {
+        font-size: 11px;
+    }
+
+    .telegram-icon {
+        width: 46px;
+        height: 46px;
+    }
+
+    .arrow-circle {
+        width: 32px;
+        height: 32px;
+    }
+}
