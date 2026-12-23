@@ -467,4 +467,13 @@ body {
         height: 32px;
     }
 }
+.ad-manager a,
+.ad-manager a:link,
+.ad-manager a:visited,
+.ad-manager a:hover,
+.ad-manager a:active {
+    text-decoration: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
 
